@@ -31,9 +31,12 @@ Executing the queries in Databricks to observe their results.
 
 Reviewing the results to understand how NULL handling affects the information returned by SQL queries.
 ## Tools and Technologies
-- SQL
-- Databricks
 
+### Tool 
+- SQL - Writing and executing database queries
+- Databricks - SQL development and query execution
+- GitHub - Storing and documenting project files
+- 
 ## Key Takeaways
 Working with NULL functions develops an understanding of how missing data is handled in relational databases and why proper NULL management is important for data accuracy and consistency.
 
